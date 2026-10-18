@@ -22,7 +22,7 @@ Chemists have developed visual conventions to show how a geometrical arrangement
 Load the file Molfile `OCN.mol`:
 
 ```Java
-    cd https://garcias.github.io/Chem122-2016/vsepr/
+    cd vsepr
     load OCN.mol
     centerat average
 ```

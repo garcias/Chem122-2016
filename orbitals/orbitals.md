@@ -11,10 +11,10 @@ In this tutorial, you will:
 
 ## JMol Console tutorial on orbitals
 
-Jmol Console can also display orbitals and electron density. Use `cd` to point to this URL, and load the output file (`.out`) for a Neon atom.
+Jmol Console can also display orbitals and electron density. Use `cd` to point to the orbitals directory, and load the output file (`.out`) for a Neon atom.
 
 ```Java
-    cd https://garcias.github.io/Chem122-2016/orbitals/
+    cd orbitals
     load Ne.out
     centerat average
 ```
@@ -56,8 +56,7 @@ The `orbitals/` directory contains several files with a `.out` ending. Each is a
     centerat average
 ```
 
-(If in doubt, switch back to the Cloud9 console and use `ls` to find out what other output files are available.)
-
+Available ouptut files currently include: `Ne.out`, `N2.out`, `methane.out`, `ethene.out`.
 
 ## Exercise: Nitrogen
 
@@ -67,7 +66,7 @@ Load the GAMESS output for nitrogen. It displays the molecule with the bond axis
 
 **Pi bonding.** MO #5 is spread among the atoms, but with a node containing the atoms and the bond axis. It is notated &pi;(2p), because it resembles two parallel 2p<sub>y</sub> orbitals, one from each atom. MO #6 looks exactly the same, but rotated 90º, as if formed from two parallel 2p<sub>z</sub> orbitals. Note that the energies listed for each one are identical, so they are considered degenerate. Draw representations of these MOs using linear combinations of atomic orbitals.
 
-MO #7 is like MO #3 in that it spreads across the molecule, but it contains two nodes, each one centered on an atom. The placement of these nodes is reminiscent of the 2p<sub>x</sub> atomic orbitals, so it is notated &sigma;(2p). Draw a representations of this MO using a linear combinations of atomic orbitals. To see its antibonding counterpart &sigma;*(2p), display MO #10.
+MO #7 is like MO #3 in that it spreads across the molecule, but it contains two nodes, each one centered on an atom. The placement of these nodes is reminiscent of the 2p<sub>x</sub> atomic orbitals, so it is notated &sigma;(2p). Draw a representation of this MO using a linear combinations of atomic orbitals. To see its antibonding counterpart &sigma;*(2p), display MO #10.
 
 
 ## Exercise: ethene

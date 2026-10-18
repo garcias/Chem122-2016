@@ -30,10 +30,9 @@ JSME is a web app that runs in your browser. Search for an available JSME implem
 ### Visualize the structure of ethane
 
 1. Start up [Jmol Console](https://garcias.github.io/jmol-console/). 
-2. Use `cd` to point to this URL, and `load` to construct a model from the SMILES string. The `$` tells Jmol to that `CC` is SMILES notation and not a file name.
+2. Use  `load` to construct a model from the SMILES string. The `$` tells Jmol to that `CC` is SMILES notation and not a file name.
 
 ```Java
-    cd https://garcias.github.io/Chem122-2016/shape/
     load $CC
     centerat average
 ```
