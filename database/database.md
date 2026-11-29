@@ -6,12 +6,19 @@ It is often more reliable to search according to structure of your compound.
 
 ## PubChem database tutorial with ketamine
 
+> [!IMPORTANT]
+> PubChem has changed how you find HSDB-sourced information for a given excerpt. Instead of deep-linking directly to the specific information in HSDB, it just links to the general HSDB record for the molecule. This adds an extra step, requiring you to find that information in the record yourself. A convenient workaround: copy a phrase from the excerpt, click to the HSDB record, then use cmd-F or ctrl-F to search for that phrase in the record and jump to it.
+
 1. Look up the structure of ketamine and use JSME to determine its SMILES string,
 2. Navigate to the PubChem project at [pubchem.ncbi.nlm.nih.gov](https://pubchem.ncbi.nlm.nih.gov)
 3. Search for the word "ketamine". You should get over 20 results spanning multiple pages.
 4. Replace "ketamine" in the search field with the SMILES string: `CNC1(CCCCC1=O)C1=CC=CC=C1Cl`. This time you should get only one result. Click the result to open its information page.
 5. The information page is extensive, so use the table of contents to locate different types of information. For this project the most interesting information will be in the chapters **Drug and Medication information**, **Pharmacology**, **Biochemistry**, and **Biomolecular interactions**. The page shows some sections partially, so for each section below, click the link-out button to open it fully in a new tab.
 6. In the chapter **Drug and Medication information**, find and open the section "Therapeutic Uses". Each entry provides an excerpt or abstract, followed by information about the source and a link. Read through the entries and find three therapeutic uses (for humans); record a brief description of each use and record the name and url of the source. At least one of these should have a link that starts with "PMID" followed by a number; this is a link to a PubMed bibliographic page on that source.
+
+> [!TIP]
+> To view the complete list of therapeutic uses, click the link to the HSDB record for ketamine, and then skip down to the section **Pharmacology > Therapeutic Uses**.
+
 7. In the chapter **Pharmacology and Biochemistry**, open the section "Absorption, Distribution and Excretion".
     - Decide whether ingestion (which is subject to first-pass metabolism) would be an effective way to dose ketamine.
     - Estimate approximately the half life of ketamine distribution into tissues. Record a citation for the study.
